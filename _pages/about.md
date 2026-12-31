@@ -56,19 +56,18 @@ selected_papers: true
 
 <div class="content-container">
 
-I’m a senior at <a href="http://gatech.edu">Georgia Tech</a>, pursuing a B.S. in <a href="https://www.isye.gatech.edu/">Industrial & Systems Engineering</a> with a specialization in <a href="https://www.isye.gatech.edu/academics/undergraduate/degrees/operations-research">Operations Research</a> and a minor in <a href="https://www.cc.gatech.edu/">Computer Science</a> focused on AI and machine learning.
+I’m a senior at <strong><a href="http://gatech.edu">Georgia Tech</a></strong>, pursuing a B.S. in <a href="https://www.isye.gatech.edu/">Industrial & Systems Engineering</a> with a specialization in <a href="https://www.isye.gatech.edu/academics/undergraduate/degrees/operations-research">Operations Research</a> and a minor in <a href="https://www.cc.gatech.edu/">Computer Science</a> focused on AI and machine learning.
 
 <br><br>
 
-Currently, I am an Industrial Engineering Intern at Apple, where I work on simulation modeling, operations research, and optimization to help design and scale the systems behind the manufacturing of Apple products. I’ve also interned at <a href="https://www.cmu.edu/dietrich/statistics-datascience/index.html">CMU’s Dept. of Statistics and Data Science</a>, applying data science & ML to healthcare analytics, and at Optum, working on data engineering to improve healthcare quality measurement pipelines.
+I recently spent 7 months as an intern on the Industrial Engineering & Innovation team at <strong><a href="https://www.apple.com">Apple</a></strong>, where I worked on simulation modeling, operations research, and optimization to help design and scale the systems behind the manufacturing of Apple products. Previously, I interned at <a href="https://www.cmu.edu/dietrich/statistics-datascience/index.html">CMU’s Dept. of Statistics and Data Science</a>, applying data science & ML to healthcare analytics, and at Optum, working on data engineering to improve healthcare quality measurement pipelines.
 
 <br><br>
 
-I also conducted research in the <a href="https://ssog.ae.gatech.edu/">Space Systems Optimization Group</a> under <a href="https://ae.gatech.edu/directory/person/koki-ho">Prof. Koki Ho</a>, Dr. Masafumi Isaji, and Dr. Nick Gollins where I developed optimization models for autonomous rover routing and decision-making under uncertainty. I presented this work at AIAA ASCEND 2026 as the first author.
-
+I also conducted research in the <a href="https://ssog.ae.gatech.edu/">Space Systems Optimization Group</a> under <a href="https://ae.gatech.edu/directory/person/koki-ho">Prof. Koki Ho</a>, <a href="https://www.aoe.vt.edu/people/faculty/masafumi-isaji.html">Prof. Masafumi Isaji</a>, and Dr. Nick Gollins where I developed optimization models for autonomous routing and decision-making under uncertainty. I presented this work as first author at <a href="https://www.ascend.events/"> AIAA ASCEND</a> 2026 in Washington D.C., and received a GT President's Undergraduate Research (PURA) Travel Award for this.
 <br><br>
 
-Beyond academics, I’m a Senior Associate at the <a href="https://gtangelnetwork.com">GT Angel Network</a>, supporting Georgia Tech’s first angel investment community, and I perform with the GT Aarohi Indian Classical Arts association. In my free time, I enjoy playing tennis, exploring coffee shops, and trying new desserts. I’m always happy to connect — feel free to reach out!
+In my free time, I enjoy playing tennis, exploring coffee shops, and trying new desserts. I’m always happy to connect — feel free to reach out!
 <br><br>
 
 </div>
