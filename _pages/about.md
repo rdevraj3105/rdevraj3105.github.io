@@ -6,8 +6,8 @@ subtitle:
 
 profile:
   align: right
-  image: rohan.jpeg
-  image_circular: true
+  image: rohan_apple5.jpeg
+  image_circular: false
   address: >
 
 news: false
